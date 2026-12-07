@@ -1,10 +1,10 @@
 # 🌡️ ThermoSmart-ESP32-C6-LCD-1.47
 
-![Platform](https://shields.io)
-![Board](https://shields.io)
-![Framework](https://shields.io)
-![Filesystem](https://shields.io)
-![License](https://shields.io)
+![Platform](https://img.shields.io/badge/Platform-ESP32--C6-blue?style=flat-square&logo=espressif)
+![Board](https://img.shields.io/badge/Board-Waveshare%201.47%22%20LCD-00979D?style=flat-square)
+![Framework](https://img.shields.io/badge/IDE-Arduino-00979D?style=flat-square&logo=arduino)
+![Filesystem](https://img.shields.io/badge/FS-LittleFS-orange?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 Умный автономный термостат на базе **Waveshare ESP32-C6-LCD-1.47** с цветным IPS-дисплеем `320×172`, датчиком температуры и влажности **SHTC3** и встроенным адаптивным веб-интерфейсом (светлая и тёмная темы, графики, журнал событий, OTA-обновление по воздуху).
 
