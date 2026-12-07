@@ -52,7 +52,7 @@ ThermoSmart-ESP32-C6-LCD-1.47/
 #define TFT_BL_BRIGHTNESS   120
 
 // Калибровка датчика SHTC3 (компенсация нагрева от платы)
-#define TEMP_CALIBRATION    -3.0
+#define TEMP_CALIBRATION    0.0
 #define HUM_CALIBRATION     0.0
 
 // Учётные данные по умолчанию
