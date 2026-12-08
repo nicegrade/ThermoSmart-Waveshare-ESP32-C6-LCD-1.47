@@ -25,7 +25,7 @@
 #define TFT_RST_PIN         21
 #define TFT_BL_PIN          22
 #define TFT_BL_BRIGHTNESS   120     // ~47% (строго <= 128 для защиты матрицы!)
-#define TFT_ROTATION        1       // 1 или 3 — горизонтальная ориентация (320x172)
+#define TFT_ROTATION        3       // 1 или 3 — горизонтальная ориентация (320x172)
 
 // ========== Настройки SHTC3 ==========
 #define SHTC3_ADDR              0x70
